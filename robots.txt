@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /thank-you.html
 
-Sitemap: https://tbusath.github.io/longview-septic-service/sitemap.xml
+Sitemap: https://longviewsepticservice.com/sitemap.xml
